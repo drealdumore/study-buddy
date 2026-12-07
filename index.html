@@ -7620,7 +7620,7 @@
       // ====== EDIT THESE ======
       const CONFIG = {
         appStoreUrl: "", // removed (no iOS)
-        googlePlayUrl: "https://github.com/drealdumore/study-buddy/releases/download/sb/sb-v2.apk", // APK download
+        googlePlayUrl: "https://github.com/drealdumore/study-buddy/releases/download/untagged-bdc86e4d8f747898c0eb/sb.v3.apk", // APK download
         supportEmail: "", // your support email
         pressKitUrl: "", // link to your press kit
         screens: { home: "", disc: "", sess: "", chat: "" }, // your real screenshots: Home, Find people, Sessions, Chat
@@ -7754,7 +7754,7 @@ document
           if (CONFIG.googlePlayUrl) {
             a.href = CONFIG.googlePlayUrl;
             a.target = "_blank";
-            a.setAttribute("download", "sb-v2.apk");
+            a.setAttribute("download", "sb-v3.apk");
           }
         });
         document.querySelectorAll('[data-slot="email"]').forEach((a) => {
